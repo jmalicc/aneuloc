@@ -1,0 +1,14 @@
+# Python 3.12 (tested with 3.12.16)
+# Install: pip install -r requirements.txt
+
+# Core (used in preprocessing.ipynb)
+numpy==2.5.4
+pandas==3.1.1
+scipy==1.18.1
+nibabel==5.5.0
+matplotlib==3.11.2
+
+# Running the notebooks
+jupyterlab==4.6.6
+ipykernel==7.4.0
+nbconvert==7.17.2
